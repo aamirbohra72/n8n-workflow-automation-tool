@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1785065770275,
+      "tag": "0000_goofy_midnight",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1785066877705,
+      "tag": "0001_neat_skrulls",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1785067000000,
+      "tag": "0002_vector_hnsw",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1785081631153,
+      "tag": "0003_easy_scorpion",
+      "breakpoints": true
+    }
+  ]
+}

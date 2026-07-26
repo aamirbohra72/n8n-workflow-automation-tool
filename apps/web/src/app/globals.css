@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0b0f14;
+  --foreground: #e8eef5;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  min-height: 100vh;
+}
+
+@layer components {
+  .field-input {
+    @apply w-full rounded-md border border-[#2a3a52] bg-[#0f141d] px-2.5 py-1.5 text-sm text-slate-100 outline-none placeholder:text-slate-600 focus:border-[#4a6fa5];
+  }
+}
+
+/* React Flow dark tweaks */
+.react-flow__edge-path {
+  stroke: #6b7c93 !important;
+}
+
+.react-flow__attribution {
+  display: none;
+}
